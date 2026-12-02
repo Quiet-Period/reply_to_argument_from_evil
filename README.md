@@ -42,7 +42,7 @@ P9. God eliminates all evil. (1,8)
 C. There is no evil. (9)
 ```
 
-**Mackie's 1955** argument is presented as a seqeuence of **Propositions** (**Sentences**) with certain alleged formal characteristics: **Validity**, **Soundness**, etc. (E.g. - the **Syntactic View** above). Let's dub the above forumlation **[LPE 2008]**.
+**Mackie's 1955** argument is presented as a seqeuence of **Propositions** (**Sentences**) with certain allegedly formal characteristics: **Validity**, **Soundness**, etc. (E.g. - the **Syntactic View** above). Let's dub the above forumlation **[LPE 2008]**.
 
 Philosophers and logicians have then historically quibbled over these various stipulated axioms/premises to show that the **Arugment** stands or falls. Significant progress in these narrow topics has typically accompanied the arrival of powerful new logical machinery.
 
@@ -105,7 +105,7 @@ Consider the following **Complex Predicate**:
     * Given that the **Extensions** of `S`, `R`, `Q` can vary on. the **Structure** (per the above). One must show that the Inferential Profile/Axiom Definition holds not just a specific **Model** (but in all relevant ones).
 1. **Second-Order Realizability**
     * Variant of the above, one must show that a **Definition** for a **Complex Predicate** isn't *merely* a **Disjunct**.
-    * I dislike importing the philosophical jargon term **Multiple Realizability** but I think it's fairly forward and familiar in this context. The idea being that multiple conditions can **Disjunctively Satisfy** the **Definition** for a (**Complex**) **Predicate** `P`. **Second-Order Realizability** involves precisely fixing the relevant **Disjunctions** - a trivial property I've called: [Exhaustive OR](https://www.thoughtscript.io/blog/000000000161).
+    * I dislike importing the philosophical jargon term **Multiple Realizability** but I think it's fairly forward and familiar in this context. The idea being that multiple conditions can **Disjunctively Satisfy** the **Definition** for a (**Complex**) **Predicate** `P`. **Second-Order Realizability** involves precisely fixing the relevant **Disjunctions** - a somewhat unoriginal property I've called: [Exhaustive OR](https://www.thoughtscript.io/blog/000000000161) that was recently [implemented in C# 15](https://devblogs.microsoft.com/dotnet/csharp-15-union-types/).
         * Rephrasing this formulation slightly: to prove conclusively that a **Complex Disjunctive Definition** is an **Exhaustive OR**.
     * To be clear: this *is not* the Logical claim: `(p ↔ (q ∧ r)) → (p ↔ ((q ∧ r) ∨ z))` which **is not** a **Logical Tautology**.
         * It'd be closer to: `¬(p ↔ (q ∧ r)) ∧ (p ↔ ((q ∧ r) ∨ z))` for some **Definition** of **Complex Predicate** `P`. (e.g. - the denial that the left-hand is correct in the first place.)
@@ -126,7 +126,7 @@ We shall here take a predominantly *Meta-Schematic* approach to defend or attack
 An **Argument** `A` that is **Sound** and **Valid** in and **Satisfied** by a **Model** `M` might not be in some **Structure** `N` where `N ↪ M`. Two immediate takeaways: (a) this is consistent with there being some **Possible World** where **[LPE 2008]** fails - is either **Invalid** or **Unsound**; or (b) this is consistent with some **Models** having vacuously defined **Extensions**, etc.
 
 There are some further insights that go beyond the prior findings. For example:
-1. Since any **Structure** `S` can be extended (in the various well-established ways described before) indefinitely, a conclusive Proof for the Non-Existence of God must be proved **Globally** across all **Models**, **Structures**. They must show that there is **Resolving Structure**.
+1. Since any **Structure** `S` can be extended (in the various well-established ways described before) indefinitely, a conclusive Proof for the Non-Existence of God must be proved **Globally** across all **Models**, **Structures**. They must show that there is *no* **Resolving Structure**.
 1. No such **Argument** or technique/method of **Arguments** exists to do this arbitrarily across all such Set Theoretic **Strcutures** (and Number Theoretic Induction doesn't apply here since the **Successor Function** isn't at play).
 1. Moreover, there are competing views on the way that we're to understand the overall hierarchy and arrangement of **Structures** to each other.
     * The well-known debates surrounding `S4` and `S5` **Modal Logic** for example.
