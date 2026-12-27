@@ -50,7 +50,7 @@ Philosophers and logicians have then historically quibbled over these various st
 
 An **Argument** informed from **Modal Logic** showing that **[LPE 2008]** is **Invalid**. In **Modal (Kripke) Frame** terminology there are some **Possible Worlds** where one or more **Premises**/**Propositions** of the **Argument** might fail.
 
-There are fairly straightforward relationships between **Modal (Kripke) Frames** and more general **Model Classes** (**Satisfying** some Set of **Sentences**). (This should come as no great surprise since **Modal (Kripke) Frames** are **Models** associated by way of the **Accessibility Relation**. **Local Satisfiability** at some **Possible World** is typically defined as a specific Model-Theoretic **Structure** **Satisfying** some **Propositions**).
+There are fairly straightforward relationships between **Modal (Kripke) Frames** and more general **Model Classes** (**Satisfying** some Set of **Sentences**). (This should come as no great surprise since **Modal (Kripke) Frames** are **Models** associated by way of the **Accessibility Relation**. **Local Satisfiability** at some **Possible World** is typically defined as a specific Model-Theoretic **Structure** **Satisfying** some **Propositions**.)
 
 ## Newerish Mathematics
 
