@@ -152,7 +152,7 @@ This should be considered a broad win for any theist (although it doesn't "prove
 
 ### Speaks 2008
 
-Critics of **[LPE 2008]** *need not* to deploy the following architecture for their view:
+Critics of **[LPE 2008]** *need not* be required to deploy the following architecture for their view:
 1. *N*-many moral **Predicates**.
 1. Which would also seem to necessitate an infinite number of so-called **Bridge Laws** linking each **Predicate** to each other. (A property of various **Theories** that's traditionally been considered a liability: e.g. - unnecessarily plenitudinous and/or profiligate.)
 
